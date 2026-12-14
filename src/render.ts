@@ -58,7 +58,7 @@ export function renderPage() {
 
     <section class="trust" aria-labelledby="trust-title" data-scene="trust">
       <h2 id="trust-title">Интересно пробовать.<br><span>Весело достигать.</span></h2>
-      <div class="trust-mascot"><div class="mascot-wave-sprite" role="img" aria-label="Надеждик машет крылом"><span class="wave-body"></span><span class="wave-wing"></span></div></div>
+      <div class="trust-mascot"><div class="mascot-wave-sprite" role="img" aria-label="Надеждик в панаме с картой машет крылом"><span class="wave-body"></span><span class="wave-wing"></span></div></div>
       ${action('Найти занятие', 'data-scroll="#directions"', 'trust-action')}
     </section>
 
@@ -66,8 +66,8 @@ export function renderPage() {
       <div class="areas-heading"><h2 class="display-title" id="areas-title">Что интересно<br>вашему ребёнку?</h2>${wave('areas-wave')}</div>
       <div class="area-cards">
         <article class="area-card area-sport"><h3>Спорт</h3><p>Играть, двигаться и быть частью команды. Футбол для детей и подростков.</p><span class="area-detail">Академия футбола · Юниор</span><div class="area-picture"><span class="area-orbit">${icon('ball')}</span>${mascot('football.webp')}</div><button class="pill" data-category="sport">Выбрать футбол</button></article>
-        <article class="area-card area-languages"><h3>Языки</h3><p>Знакомиться с миром через новый язык. Английский и китайский.</p><span class="area-detail">Игра, общение, открытия</span><div class="area-picture"><span class="area-orbit">${icon('globe')}</span>${mascot('english.webp')}</div><button class="pill" data-category="languages">Выбрать язык</button></article>
-        <article class="area-card area-creative"><h3>Творчество<br>и школа</h3><p>Открывать возможности тела и уверенно готовиться к школьной жизни.</p><span class="area-detail">Хореография · Подготовка к школе</span><div class="area-picture"><span class="area-orbit">${icon('music')}</span>${mascot('dance.webp')}</div><button class="pill" data-category="creative">Узнать о занятиях</button></article>
+        <article class="area-card area-languages"><h3>Языки</h3><p>Знакомиться с миром через новый язык. Английский и китайский.</p><span class="area-detail">Игра, общение, открытия</span><div class="area-picture"><span class="area-orbit">${icon('globe')}</span>${mascot('calligraphy.webp', '', 'Надеждик пишет иероглиф кистью')}</div><button class="pill" data-category="languages">Выбрать язык</button></article>
+        <article class="area-card area-creative"><h3>Творчество<br>и школа</h3><p>Открывать возможности тела и уверенно готовиться к школьной жизни.</p><span class="area-detail">Хореография · Подготовка к школе</span><div class="area-picture"><span class="area-orbit">${icon('music')}</span>${mascot('artist.webp', '', 'Надеждик рисует парусник на холсте')}</div><button class="pill" data-category="creative">Узнать о занятиях</button></article>
       </div>
     </section>
 
